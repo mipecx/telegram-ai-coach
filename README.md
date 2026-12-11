@@ -1,4 +1,4 @@
-# telegram_bot
+# telegram-ai-coach
 
 Telegram assistant bot built on **aiogram 3 + OpenAI**, with onboarding and coaching scenarios.
 
@@ -12,7 +12,7 @@ Telegram assistant bot built on **aiogram 3 + OpenAI**, with onboarding and coac
 ## Structure
 
 ```
-telegram_bot/
+telegram-ai-coach/
 ├── bot.py                  # Entry point, bot initialization
 ├── handlers.py             # Command and message handlers
 ├── states.py               # FSM states
